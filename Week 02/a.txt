@@ -1,0 +1,9 @@
+When to use what?
+Use Sync:
+Small scripts
+CLI tools
+Startup config
+Use Async:
+Web servers
+APIs
+Large file operations
